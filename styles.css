@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: black;
+}
+
+header, nav {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+header {
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: red;
+    color: white;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: yellow;
+}
+
+nav {
+    gap: 2rem;
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0,3s;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+@media (max-width: 425px) {
+    nav a {
+        font-size: 0.75rem;
+    }
+}
+
+h1 {
+    margin-bottom: 1rem;
+    font-size: 2.5rem;
+    color: red;
+}
+
+main p {
+    margin-bottom: 2rem;
+    font-size: 1.2rem;
+}
+
+.hero {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 3rem;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero img {
+    width: 500px;
+    min-width: 300px;
+    border-radius: 12px;
+}
+
+main {
+    align-items: center;
+    text-align: center;
+}
+
+.hero-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.hero-text h2 {
+    margin-bottom: 1rem;
+    font-size: 2rem;
+    color: red;
+}
+
+.hero-text p {
+    font-size: 1.1rem;
+    text-align: justify;
+    font-style: italic;
+}
+
+.hero-text ul {
+    margin-left: 2rem;
+    margin-bottom: 1.25;
+}
+
+.hero-text li {
+    margin-bottom: 0.5rem;
+}
+
+.produtos {
+    display: flex;
+    flex-wrap:wrap;
+    gap: 2rem;
+
+}
+
+.card {
+    min-width: 250px;
+    padding: 2rem;
+    text-align: center;
+    color: white;
+    transition: transform 0.4s;
+    background: #db0007;
+    border-radius: 20px 0 20px 0;
+
+}
+
+.card img {
+    width: 150px;
+    height: 150px;
+    margin-bottom: 1rem;
+    border-radius: 50%;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+
+}
+
+.card h3 {
+    font-size: 1.2rem;
+    font-weight: 0.5rem;
+
+}
+
+.card p {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
